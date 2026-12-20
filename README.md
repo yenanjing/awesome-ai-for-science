@@ -260,6 +260,7 @@ This list focuses specifically on **AI systems that automate the scientific rese
 | [**qinxi1477/Vibe-Idea**](https://github.com/qinxi1477/Vibe-Idea) | ⭐ 11 | `Python` | 我们提出了 Vibe Idea 范式——Reserach Alpha，这是一个专注于想出高质量论文idea的科研 agent，面向 AI/ML 研究选题与 idea 打磨。 |
 | [**rekursiv-ai/wesearch**](https://github.com/rekursiv-ai/wesearch) | ⭐ 11 | `Python` | A web research toolkit for agents. |
 | [**henryzhangpku/autonomous-quant-researcher**](https://github.com/henryzhangpku/autonomous-quant-researcher) | ⭐ 11 | `Python` | An LLM proposes trading hypotheses; trusted code decides whether they are true. A bounded research loop built on Karp... |
+| [ReMynd](https://remyndai.com) | - | - | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
