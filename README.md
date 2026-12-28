@@ -697,6 +697,7 @@ This list focuses specifically on **AI systems that automate the scientific rese
 | [**AISmithLab/HumanStudy-Bench**](https://github.com/AISmithLab/HumanStudy-Bench) | ⭐ 19 | `Python` | HumanStudy-Bench: Towards AI Agent Design for Participant Simulation |
 | [**magnus919/SlopSearX**](https://github.com/magnus919/SlopSearX) | ⭐ 15 | `Rust` | Self-hosted search and research infrastructure for AI agents. Query web and specialist sources through MCP, run durab... |
 | [**ScilifelabDataCentre/scilifelab-ai-agent-mcp-workshop-2026-03-05**](https://github.com/ScilifelabDataCentre/scilifelab-ai-agent-mcp-workshop-2026-03-05) | ⭐ 12 | `Jupyter Notebook` | A workshop on "Developing AI Agents in Life Sciences" by SciLifeLab Data Centre. Hands-on sessions at Air & Fire, Sol... |
+| [**omnidocai/PP-DocLayoutV4**](https://github.com/omnidocai/PP-DocLayoutV4) | ⭐ 2 | `Python` | Cross-platform ONNX/OpenVINO/PaddlePaddle/Rust document layout analysis port (25 classes, reading order, parity bench... |
 
 ---
 
