@@ -1,5 +1,16 @@
 [
   {
+    "description": "Agent-ready finite-element workflows: editable models, pre-run checks, numerical solves and result verification.",
+    "forks": 4,
+    "language": "Python",
+    "name": "haoming-luo/agentfem",
+    "stars": 57,
+    "topics": "abaqus,agent-skills,ai-agents,ai-native,cae,cast3m,claude-skills,computational-mechanics,conda-forge,cuda,dolfinx,fem,fenicsx,finite-element-analysis,finite-element-method,model-context-protocol,mpi,neural-network,physics-informed-machine-learning,scientific-computing,surrogate-models",
+    "updated": "2026-12-28T02:27:15Z",
+    "url": "https://github.com/haoming-luo/agentfem",
+    "category": "⚗️ AI for Materials & Physical Sciences"
+  },
+  {
     "description": "A set of ready to use Agent Skills for research, science, engineering, analysis, finance and writing.",
     "forks": 1824,
     "language": "Python",

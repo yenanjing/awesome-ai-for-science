@@ -6,7 +6,7 @@
   ![GitHub stars](https://img.shields.io/github/stars/yenanjing/awesome-ai-for-science?style=flat-square)
   ![Last Updated](https://img.shields.io/badge/last%20updated-2026-12-28-blue?style=flat-square)
 
-  <p>Collected <strong>579</strong> repositories across <strong>10</strong> categories covering the full spectrum of AI-driven research automation.</p>
+  <p>Collected <strong>580</strong> repositories across <strong>10</strong> categories covering the full spectrum of AI-driven research automation.</p>
 </div>
 
 ---
@@ -673,6 +673,7 @@ This list focuses specifically on **AI systems that automate the scientific rese
 | [**black-yt/WeatherGFT**](https://github.com/black-yt/WeatherGFT) | ⭐ 170 | `Python` | [NeurIPS'24] Generalizing Weather Forecast to Fine-grained Temporal Scales via Physics-AI Hybrid Modeling |
 | [**PaddlePaddle/PaddleMaterials**](https://github.com/PaddlePaddle/PaddleMaterials) | ⭐ 132 | `Python` | PaddleMaterials is a data-mechanism dual-driven, foundation model development and deployment, end to end toolkit base... |
 | [**kimimgo/awesome-ai-cae**](https://github.com/kimimgo/awesome-ai-cae) | ⭐ 76 | `Shell` | A curated list of 113 AI-ready tools for Computer-Aided Engineering — CFD, FEA, SPH, DEM, differentiable simulation, ... |
+| [**haoming-luo/agentfem**](https://github.com/haoming-luo/agentfem) | ⭐ 57 | `Python` | Agent-ready finite-element workflows: editable models, pre-run checks, numerical solves and result verification. |
 | [**Neural-Litho/Neural-Lithography**](https://github.com/Neural-Litho/Neural-Lithography) | ⭐ 57 | `Python` | Official implementation of Neural Lithography (SIGGRAPH Asia 2023) |
 | [**NERSC/sc23-dl-tutorial**](https://github.com/NERSC/sc23-dl-tutorial) | ⭐ 49 | `Python` | SC23 Deep Learning at Scale Tutorial Material |
 | [**sherrylixuecheng/awesome-ai4chem**](https://github.com/sherrylixuecheng/awesome-ai4chem) | ⭐ 49 |  | Awesome AI for chemistry papers |
@@ -718,9 +719,9 @@ This list focuses specifically on **AI systems that automate the scientific rese
 
 ## 📊 Stats
 
-- **Total repositories**: 579
+- **Total repositories**: 580
 - **Categories**: 10
-- **Top languages**: Python(358), TypeScript(68), JavaScript(30), Jupyter Notebook(19), Rust(15), HTML(14), Shell(10), Go(3)
+- **Top languages**: Python(359), TypeScript(68), JavaScript(30), Jupyter Notebook(19), Rust(15), HTML(14), Shell(10), Go(3)
 - **Last updated**: 2026-12-28
 
 ### 🏆 Top 20 by Stars
