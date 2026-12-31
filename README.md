@@ -612,6 +612,7 @@ This list focuses specifically on **AI systems that automate the scientific rese
 | [**Aaryan-Kapoor/24hr-research-agent**](https://github.com/Aaryan-Kapoor/24hr-research-agent) | ⭐ 52 | `HTML` | An experimental autonomous research system that conducts comprehensive, multi-hour research sessions and produces boo... |
 | [**giatenica/gia-agentic-short**](https://github.com/giatenica/gia-agentic-short) | ⭐ 20 | `Python` | Autonomous AI-powered academic research system. |
 | [**anuj0456/arxiv-mcp-server**](https://github.com/anuj0456/arxiv-mcp-server) | ⭐ 20 | `Python` | MCP server for arXiv.org - Search, analyze, and export academic papers with AI assistants. Features advanced paper di... |
+| [**yrjmdqmmx/Tuyan**](https://github.com/yrjmdqmmx/Tuyan) | ⭐ 3 | `TypeScript` | Open-source scientific diagram workspace separating PNG image and editable SVG/PPTX workflows, with offline Tuyan-Skill and Tuyan-MCP (Apache-2.0). |
 
 ---
 
